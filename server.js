@@ -10,8 +10,7 @@ app.use(cors());
 app.use(express.json());
 
 mongoose.connect('mongodb+srv://root:root@actingdriver.quwhz3c.mongodb.net/?retryWrites=true&w=majority&appName=ActingDriver', {
-  useNewUrlParser: true,
-  useUnifiedTopology: true,
+
 });
 
 
